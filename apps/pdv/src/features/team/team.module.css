@@ -1,0 +1,28 @@
+.page {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.page h1 {
+  font-size: var(--bc-text-xl);
+}
+.note {
+  max-width: 70ch;
+  color: var(--bc-color-text-muted);
+}
+.form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) auto;
+  gap: var(--bc-space-3);
+  align-items: start;
+}
+.form > button {
+  margin-top: 1.625rem;
+}
+@media (max-width: 60rem) {
+  .form {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .form > button {
+    margin-top: 0;
+  }
+}

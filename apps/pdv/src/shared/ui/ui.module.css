@@ -1,0 +1,16 @@
+.loading {
+  display: grid;
+  place-items: center;
+  min-height: 40vh;
+  font-size: var(--bc-text-xl);
+  color: var(--bc-color-primary);
+}
+.confirm {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.confirmActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-3);
+}

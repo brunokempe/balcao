@@ -1,0 +1,88 @@
+.receipt {
+  display: grid;
+  gap: var(--bc-space-3);
+  width: min(80mm, 100%);
+  margin: 0 auto;
+  padding: var(--bc-space-3);
+  border: 1px dashed var(--bc-color-line-strong);
+  font-size: var(--bc-text-sm);
+  font-variant-numeric: tabular-nums;
+}
+.receipt header,
+.receipt footer {
+  display: grid;
+  gap: var(--bc-space-1);
+  text-align: center;
+}
+.receipt table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.receipt td {
+  padding: var(--bc-space-1) 0;
+  border-bottom: 1px dotted var(--bc-color-line-strong);
+  vertical-align: top;
+}
+.receipt td:last-child {
+  text-align: end;
+  white-space: nowrap;
+}
+.receipt dl {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: var(--bc-space-1);
+}
+.receipt dd {
+  margin: 0;
+  text-align: end;
+}
+.receipt footer {
+  color: var(--bc-color-text-muted);
+  font-size: var(--bc-text-xs);
+}
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--bc-space-3);
+}
+.summary strong {
+  display: block;
+  font-size: var(--bc-text-xl);
+  font-variant-numeric: tabular-nums;
+}
+.summary span {
+  color: var(--bc-color-text-muted);
+  font-size: var(--bc-text-sm);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-3);
+  justify-content: center;
+}
+@media print {
+  .receipt {
+    width: 72mm;
+    border: 0;
+    color: #000;
+  }
+}
+.page {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.pageHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--bc-space-3);
+}
+.pageHeader h1 {
+  font-size: var(--bc-text-xl);
+}
+.badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-1);
+}

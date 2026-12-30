@@ -1,0 +1,25 @@
+/* Na impressão sai só o que estiver marcado com data-print: o comprovante ou as etiquetas. */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  [data-print],
+  [data-print] * {
+    visibility: visible;
+  }
+  [data-print] {
+    position: absolute;
+    inset: 0 auto auto 0;
+    width: 100%;
+  }
+  dialog {
+    position: static;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    box-shadow: none;
+  }
+  dialog::backdrop {
+    display: none;
+  }
+}

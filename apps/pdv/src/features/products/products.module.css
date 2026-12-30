@@ -1,0 +1,127 @@
+.page {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.header,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bc-space-3);
+}
+.header h1 {
+  margin-right: auto;
+  font-size: var(--bc-text-xl);
+}
+.note {
+  color: var(--bc-color-text-muted);
+  font-size: var(--bc-text-sm);
+}
+.fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) auto;
+  gap: var(--bc-space-4);
+  align-items: end;
+}
+.variantsCard {
+  display: grid;
+  gap: var(--bc-space-3);
+}
+.variantsCard h2 {
+  font-size: var(--bc-text-lg);
+}
+.variant {
+  display: grid;
+  grid-template-columns: 0.7fr 1fr 1.1fr 1.4fr 0.8fr auto;
+  gap: var(--bc-space-3);
+  align-items: start;
+  min-width: 0;
+  margin: 0;
+  padding: var(--bc-space-3) 0 0;
+  border: 0;
+  border-top: 1px solid var(--bc-color-line);
+}
+.variant > button {
+  margin-top: 1.625rem;
+}
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.copies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-3);
+  list-style: none;
+}
+.copies label {
+  display: grid;
+  gap: var(--bc-space-1);
+  font-size: var(--bc-text-sm);
+  font-weight: 600;
+}
+.copies input {
+  width: 6rem;
+  min-height: var(--bc-control-height);
+  padding: var(--bc-space-1) var(--bc-space-2);
+  border: 1px solid var(--bc-color-line-strong);
+  border-radius: var(--bc-radius-md);
+}
+/* Etiqueta de 50 x 30 mm, o tamanho mais comum das impressoras térmicas de etiqueta. */
+.sheet {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2mm;
+}
+.label {
+  display: grid;
+  justify-items: center;
+  width: 50mm;
+  height: 30mm;
+  padding: 1.5mm;
+  overflow: hidden;
+  border: 1px dashed var(--bc-color-line-strong);
+  background: #fff;
+  color: #000;
+  font-size: 7pt;
+  line-height: 1.15;
+  text-align: center;
+  break-inside: avoid;
+}
+.label > strong:first-child {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.labelPrice {
+  font-size: 10pt;
+}
+.labelBarcode {
+  width: 42mm;
+  height: 10mm;
+}
+.labelCode {
+  font-family: ui-monospace, monospace;
+  letter-spacing: 0.08em;
+}
+@media print {
+  .label {
+    border: 0;
+  }
+}
+@media (max-width: 60rem) {
+  .fields,
+  .variant {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.taxes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--bc-space-3);
+  align-items: start;
+}

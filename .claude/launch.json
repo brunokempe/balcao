@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "balcao-api",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "-w", "@balcao/api"],
+      "port": 3434
+    },
+    {
+      "name": "balcao-pdv",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "-w", "@balcao/pdv"],
+      "port": 5174
+    }
+  ]
+}

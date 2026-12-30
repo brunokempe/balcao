@@ -1,0 +1,79 @@
+.shell {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: 100dvh;
+}
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bc-space-3) var(--bc-space-5);
+  padding: var(--bc-space-2) var(--bc-space-5);
+  border-bottom: 1px solid var(--bc-color-line);
+  background: var(--bc-color-surface);
+}
+.logo {
+  display: block;
+  width: 8rem;
+}
+.nav {
+  display: flex;
+  gap: var(--bc-space-1);
+  overflow-x: auto;
+}
+.nav a {
+  padding: var(--bc-space-2) var(--bc-space-3);
+  border-radius: var(--bc-radius-md);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.nav a:hover,
+.nav a[aria-current] {
+  background: var(--bc-color-primary-soft);
+  color: var(--bc-color-on-primary-soft);
+}
+.session {
+  display: flex;
+  align-items: center;
+  gap: var(--bc-space-3);
+  margin-left: auto;
+  font-size: var(--bc-text-sm);
+  line-height: 1.3;
+  text-align: end;
+}
+.content {
+  width: 100%;
+  max-width: 82rem;
+  margin: 0 auto;
+  padding: var(--bc-space-5);
+}
+.auth {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: var(--bc-space-4);
+}
+.auth section {
+  display: grid;
+  gap: var(--bc-space-4);
+  width: min(26rem, 100%);
+}
+.auth h1 {
+  font-size: var(--bc-text-xl);
+}
+.form {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.authLogo {
+  width: 11rem;
+}
+@media (max-width: 48rem) {
+  .content {
+    padding: var(--bc-space-3);
+  }
+  .session span {
+    display: none;
+  }
+}

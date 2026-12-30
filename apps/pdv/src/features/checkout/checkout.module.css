@@ -1,0 +1,127 @@
+.checkout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 22rem;
+  gap: var(--bc-space-5);
+  align-items: start;
+}
+.items {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.scan {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-3);
+  align-items: end;
+}
+.scanField {
+  flex: 1 1 18rem;
+}
+.scanField input {
+  font-size: var(--bc-text-lg);
+}
+.lines {
+  list-style: none;
+  border: 1px solid var(--bc-color-line);
+  border-radius: var(--bc-radius-md);
+  background: var(--bc-color-surface);
+}
+.lines li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 7rem auto;
+  gap: var(--bc-space-3);
+  align-items: center;
+  padding: var(--bc-space-3) var(--bc-space-4);
+}
+.lines li + li {
+  border-top: 1px solid var(--bc-color-line);
+}
+.lineName {
+  display: grid;
+}
+.lineName small {
+  color: var(--bc-color-text-muted);
+}
+.money {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  text-align: end;
+}
+.payment {
+  position: sticky;
+  top: var(--bc-space-4);
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.payment h2 {
+  font-size: var(--bc-text-lg);
+}
+.totals {
+  display: grid;
+  grid-template-columns: 1fr auto;
+}
+.totals dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: var(--bc-space-3);
+  border-top: 1px solid var(--bc-color-line);
+}
+.total strong {
+  font-size: var(--bc-text-2xl);
+  font-variant-numeric: tabular-nums;
+}
+.change {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--bc-text-lg);
+}
+.hint {
+  color: var(--bc-color-text-muted);
+  font-size: var(--bc-text-sm);
+}
+.done {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.doneActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-3);
+  justify-content: center;
+}
+.picker {
+  display: grid;
+  gap: var(--bc-space-3);
+  width: min(36rem, 80vw);
+}
+.picker ul {
+  display: grid;
+  gap: var(--bc-space-3);
+  max-height: 50vh;
+  overflow-y: auto;
+  list-style: none;
+}
+.variants {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bc-space-2);
+  margin-top: var(--bc-space-2);
+}
+@media (max-width: 60rem) {
+  .checkout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .payment {
+    position: static;
+  }
+}
+@media (max-width: 40rem) {
+  .lines li {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}

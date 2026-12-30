@@ -1,0 +1,39 @@
+.page {
+  display: grid;
+  gap: var(--bc-space-4);
+}
+.page h1 {
+  font-size: var(--bc-text-xl);
+}
+.page h2 {
+  font-size: var(--bc-text-lg);
+}
+.note {
+  max-width: 70ch;
+  color: var(--bc-color-text-muted);
+}
+.create {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--bc-space-3);
+  align-items: end;
+}
+.secret {
+  display: block;
+  margin: var(--bc-space-2) 0;
+  padding: var(--bc-space-2);
+  overflow-wrap: anywhere;
+  background: var(--bc-color-surface);
+  user-select: all;
+}
+.docs {
+  display: grid;
+  gap: var(--bc-space-2);
+}
+.docs pre {
+  padding: var(--bc-space-3);
+  overflow-x: auto;
+  border-radius: var(--bc-radius-md);
+  background: var(--bc-color-surface-sunken);
+  font-size: var(--bc-text-sm);
+}

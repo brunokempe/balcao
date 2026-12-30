@@ -1,0 +1,21 @@
+.stepper {
+  display: inline-grid;
+  grid-template-columns: 2.75rem 2.25rem 2.75rem;
+  align-items: center;
+  justify-self: start;
+  border: 1px solid var(--bc-color-line-strong);
+  border-radius: var(--bc-radius-md);
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.stepper button {
+  height: 2.75rem;
+  border: 0;
+  background: transparent;
+  font-size: var(--bc-text-lg);
+  cursor: pointer;
+}
+.stepper button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}

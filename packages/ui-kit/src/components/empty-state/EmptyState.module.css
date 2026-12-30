@@ -1,0 +1,16 @@
+.empty {
+  display: grid;
+  justify-items: center;
+  gap: var(--bc-space-3);
+  padding: var(--bc-space-8) var(--bc-space-4);
+  color: var(--bc-color-text-muted);
+  text-align: center;
+}
+.mark {
+  width: 4rem;
+  color: var(--bc-color-line);
+}
+.title {
+  color: var(--bc-color-text);
+  font-size: var(--bc-text-lg);
+}
